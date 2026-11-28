@@ -115,6 +115,78 @@ python3 yocale_agent.py tools     # list Cotlet.dev tools
 python3 yocale_agent.py serve     # start the stdio MCP server (same as no argument)
 ```
 
+## What you can ask your AI to do in Yocale
+
+These are real jobs Yocale users asked about. Cotlet lets ChatGPT, Claude or any MCP client do them in your own signed-in Yocale account.
+
+### Daily calendar checks
+
+#### Can ChatGPT or Claude handle tomorrow's appointments and who is unconfirmed in Yocale for me?
+
+Yes. With Cotlet, ChatGPT or Claude reads tomorrow's calendar in your signed-in Yocale account and lists each appointment with the client, service, staff and whether the client confirmed. It flags overlaps and double bookings. Nothing changes in Yocale.
+
+Ask your agent: "List tomorrow's appointments in Yocale with client, service, staff and whether the client confirmed. Flag overlaps and double bookings."
+
+As an API endpoint: Yes. Save the check as an endpoint in Cotlet and call it every evening from n8n, Make or Zapier to get tomorrow's list.
+
+#### Can ChatGPT or Claude handle forms not filled before the appointment in Yocale for me?
+
+Yes. Yocale has intake and consent forms and automated reminders. With Cotlet, your agent lists the clients with an appointment in the next 3 days whose form is still open and drafts a reminder for each. Nothing is sent until you say yes.
+
+Ask your agent: "Which clients with an appointment in the next 3 days in Yocale have not completed their intake form or consent? Draft a reminder for each."
+
+As an API endpoint: Yes. Save the check as an endpoint in Cotlet and call it every morning from n8n, Make or Zapier to get the clients to remind.
+
+#### Can ChatGPT or Claude handle wedding date and trial answers from booking questions in Yocale for me?
+
+Yes. Yocale's online booking widget can ask custom questions. With Cotlet, your agent reads the answers for bookings in the next 60 days, such as event date, location and number of people, and puts them in one table. Nothing changes in Yocale.
+
+Ask your agent: "For Yocale bookings in the next 60 days, list the answers to my custom booking questions (event date, location, number of people) in one table."
+
+As an API endpoint: Yes. Save the table as an endpoint in Cotlet that returns the answers as JSON, and call it from n8n, Make or a script to fill a sheet.
+
+### Clients and payments
+
+#### Can ChatGPT or Claude handle duplicate and messy clients in Yocale for me?
+
+Yes. Yocale can merge duplicate clients. With Cotlet, your agent scans the client list for the same phone or email with different spelling and proposes which records to merge. Nothing is merged until you say yes.
+
+Ask your agent: "Find Yocale clients that look like duplicates (same phone or email, different spelling) and propose which to merge. Merge nothing yet."
+
+#### Can ChatGPT or Claude handle unpaid invoices, deposits and no-shows in Yocale for me?
+
+Partly. Yocale has automated invoicing and flows on its own. With Cotlet, your agent lists unpaid invoices and clients who no-showed or cancelled late in the last 30 days with the amount and drafts a message for each. Nothing is sent until you say yes.
+
+Ask your agent: "List Yocale invoices still unpaid and clients who no-showed or cancelled late in the last 30 days, with the amount, and draft a message for each."
+
+As an API endpoint: Yes. Save the list as an endpoint in Cotlet and call it every week from n8n, Make or Zapier to see who owes money.
+
+#### Can ChatGPT or Claude handle packages and memberships running out in Yocale for me?
+
+Yes. With Cotlet, your agent reads the packages and memberships of your clients in Yocale and lists those with 1 session left or a membership renewing in the next 7 days, then drafts a short offer for each. Nothing is sent until you say yes.
+
+Ask your agent: "Which Yocale clients have a package with 1 session left or a membership renewing in the next 7 days? Draft a short offer for each."
+
+As an API endpoint: Yes. Save the list as an endpoint in Cotlet and call it every week from n8n, Make or Zapier to see packages running out.
+
+#### Can ChatGPT or Claude handle clients who have not come back in Yocale for me?
+
+Yes. Yocale has automated reminders and client filters. With Cotlet, your agent lists clients whose last visit was more than 60 days ago and who have no future appointment, then drafts a comeback message for each. Nothing is sent until you say yes.
+
+Ask your agent: "List Yocale clients whose last visit was more than 60 days ago and who have no future appointment. Draft a comeback message for each."
+
+As an API endpoint: Yes. Save the list as an endpoint in Cotlet and call it every month from n8n, Make or Zapier to find clients to win back.
+
+### Reports
+
+#### Can ChatGPT or Claude handle weekly numbers per staff member in Yocale for me?
+
+Yes. Yocale has a dashboard and reports. With Cotlet, your agent reads last week's revenue, appointments and no-shows per staff member and service and compares them with the week before. Nothing changes in Yocale.
+
+Ask your agent: "Give me last week's revenue, number of appointments and no-shows per staff member and service in Yocale, compared with the week before."
+
+As an API endpoint: Yes. Save the weekly numbers as an endpoint in Cotlet and call it every Monday from n8n, Make or Zapier.
+
 ## Questions from Yocale users
 
 **Does Yocale have an API?**
