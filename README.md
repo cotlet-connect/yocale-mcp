@@ -155,7 +155,7 @@ Ask your agent: "Find Yocale clients that look like duplicates (same phone or em
 
 #### Can ChatGPT or Claude handle unpaid invoices, deposits and no-shows in Yocale for me?
 
-Partly. Yocale has automated invoicing and flows on its own. With Cotlet, your agent lists unpaid invoices and clients who no-showed or cancelled late in the last 30 days with the amount and drafts a message for each. Nothing is sent until you say yes.
+Yes. Yocale has automated invoicing and flows on its own. With Cotlet, an automation checks every day in the cloud for unpaid invoices and late cancellations or no-shows from the last 30 days, with the amount, and sends each client a message. Nothing is sent until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "List Yocale invoices still unpaid and clients who no-showed or cancelled late in the last 30 days, with the amount, and draft a message for each."
 
